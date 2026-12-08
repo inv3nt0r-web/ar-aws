@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was denken Sie? · AR-AWS</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--g:#1f5130;--g2:#2f7a48;--bg:#f7f9f6;--card:#fff;--line:#dfe8e1;--muted:#5d6b63}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#22302a;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.5}
+  .w{max-width:620px;margin:0 auto;padding:22px 16px 60px}
+  h1{font-family:Georgia,serif;font-weight:normal;color:var(--g);font-size:1.9rem;line-height:1.2;margin:8px 0 6px}
+  .lead{color:var(--muted);margin:0 0 18px}
+  .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 10px;margin:0 0 14px}
+  .q h2{font-family:Georgia,serif;font-weight:normal;font-size:1.15rem;color:var(--g);margin:0 0 10px}
+  .q h2 small{display:block;font-family:-apple-system,Arial,sans-serif;font-size:.8rem;color:var(--muted);margin-top:2px}
+  label.o{display:flex;gap:10px;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:10px;margin:0 0 7px;cursor:pointer;background:#fbfdfb}
+  label.o:has(input:checked){border-color:var(--g2);background:#eef5f0}
+  input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--g)}
+  .skala{display:flex;gap:6px}.skala label.o{flex:1;justify-content:center;flex-direction:column;gap:2px;font-size:.8rem;text-align:center}
+  textarea,input[type=text]{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fbfdfb}
+  textarea{min-height:90px}
+  .extra{border-top:2px dashed var(--line);margin:22px 0 14px;padding-top:12px;color:var(--muted);font-size:.95rem}
+  button{width:100%;font:inherit;font-size:1.1rem;background:var(--g);color:#fff;border:0;border-radius:12px;padding:15px;cursor:pointer}
+  button:disabled{opacity:.6}
+  .klein{font-size:.85rem;color:var(--muted);margin-top:10px}
+  .danke{display:none;text-align:center;padding:40px 10px}
+  .danke h1{font-size:2rem}
+  .hp{position:absolute;left:-5000px}
+  a{color:var(--g2)}
+</style>
+</head>
+<body>
+<div class="w">
+<form id="f">
+  <div style="font-size:.8rem;letter-spacing:.15em;color:var(--g2)">AR-AWS · HAVELLAND</div>
+  <h1>Was denken Sie?</h1>
+  <p class="lead">Fünf kurze Fragen, anonym, in zwei Minuten. Ihre Meinung hilft uns, es richtig zu machen. Jede Antwort ist freiwillig.</p>
+
+  <div class="q"><h2>1. Wer sind Sie?</h2>
+    <label class="o"><input type="radio" name="wer" value="Landwirt/in"> Landwirt/in</label>
+    <label class="o"><input type="radio" name="wer" value="Flächeneigentümer/in"> Flächeneigentümer/in</label>
+    <label class="o"><input type="radio" name="wer" value="Verband oder Behörde"> Verband oder Behörde</label>
+    <label class="o"><input type="radio" name="wer" value="Naturschutz oder Forschung"> Naturschutz oder Forschung</label>
+    <label class="o"><input type="radio" name="wer" value="Sonstiges"> Etwas anderes</label>
+  </div>
+
+  <div class="q"><h2>2. Was drückt bei Ihnen am meisten?<small>Mehrere Antworten möglich</small></h2>
+    <label class="o"><input type="checkbox" name="drueckt" value="Dürre und Ertrag"> Dürre und schwankender Ertrag</label>
+    <label class="o"><input type="checkbox" name="drueckt" value="Kosten für Gräben und Pumpen"> Kosten für Gräben und Pumpen</label>
+    <label class="o"><input type="checkbox" name="drueckt" value="Papierkram und Vorschriften"> Papierkram und Vorschriften</label>
+    <label class="o"><input type="checkbox" name="drueckt" value="Nachfolge auf dem Hof"> Nachfolge auf dem Hof</label>
+    <label class="o"><input type="checkbox" name="drueckt" value="Absatz und Preise"> Absatz und Preise</label>
+    <input type="text" name="drueckt_sonst" placeholder="Etwas anderes …">
+  </div>
+
+  <div class="q"><h2>3. Wasser in der Fläche halten und davon leben: Wie finden Sie die Idee?</h2>
+    <div class="skala">
+      <label class="o"><input type="radio" name="idee" value="1">gar nicht</label>
+      <label class="o"><input type="radio" name="idee" value="2">eher nicht</label>
+      <label class="o"><input type="radio" name="idee" value="3">weiß nicht</label>
+      <label class="o"><input type="radio" name="idee" value="4">ganz gut</label>
+      <label class="o"><input type="radio" name="idee" value="5">sehr gut</label>
+    </div>
+  </div>
+
+  <div class="q"><h2>4. Was bräuchten Sie, um es auf einer kleinen Fläche auszuprobieren?<small>Mehrere Antworten möglich</small></h2>
+    <label class="o"><input type="checkbox" name="braucht" value="Hilfe beim Antrag"> Hilfe beim Antrag</label>
+    <label class="o"><input type="checkbox" name="braucht" value="Sichere Förderzusage vorher"> Eine sichere Förderzusage vorher</label>
+    <label class="o"><input type="checkbox" name="braucht" value="Beispielhof sehen"> Einen Hof sehen, wo es schon läuft</label>
+    <label class="o"><input type="checkbox" name="braucht" value="Abnehmer für die Ernte"> Feste Abnehmer für die Ernte</label>
+    <label class="o"><input type="checkbox" name="braucht" value="Gespräch mit Nachbarn"> Erst mit Nachbarn oder Verband reden</label>
+    <input type="text" name="braucht_sonst" placeholder="Etwas anderes …">
+  </div>
+
+  <div class="q"><h2>5. Würden Sie jemanden beauftragen, der Planung und Antrag für Sie übernimmt?<small>Die Beratung dafür kann gefördert werden.</small></h2>
+    <label class="o"><input type="radio" name="beauftragen" value="ja"> Ja, gern</label>
+    <label class="o"><input type="radio" name="beauftragen" value="vielleicht"> Vielleicht</label>
+    <label class="o"><input type="radio" name="beauftragen" value="eher selbst"> Ich mache lieber selbst</label>
+  </div>
+
+  <div class="extra">Wenn Sie mögen, noch drei kleine Fragen:</div>
+
+  <div class="q"><h2>Haben Sie Flächen geerbt oder verpachtet?</h2>
+    <label class="o"><input type="radio" name="flaechen" value="geerbt"> Ja, geerbt</label>
+    <label class="o"><input type="radio" name="flaechen" value="verpachtet"> Ja, verpachtet</label>
+    <label class="o"><input type="radio" name="flaechen" value="nein"> Nein</label>
+  </div>
+
+  <div class="q"><h2>Möchten Sie die Initiative unterstützen?<small>Mehrere Antworten möglich</small></h2>
+    <label class="o"><input type="checkbox" name="unterstuetzen" value="weitersagen"> Weitersagen</label>
+    <label class="o"><input type="checkbox" name="unterstuetzen" value="mitmachen im Verein"> Im Verein mitmachen</label>
+    <label class="o"><input type="checkbox" name="unterstuetzen" value="spenden"> Mit einer Spende, sobald der Verein steht</label>
+  </div>
+
+  <div class="q"><h2>Was sollten wir unbedingt wissen?</h2>
+    <textarea name="text" maxlength="1500" placeholder="Lob, Kritik, Tipps, alles ist willkommen."></textarea>
+  </div>
+
+  <div class="q"><h2>Möchten Sie eine Antwort?<small>Nur wenn Sie möchten. Ohne Angabe bleiben Sie ganz anonym.</small></h2>
+    <input type="text" name="kontakt" maxlength="200" placeholder="Telefon oder E-Mail (freiwillig)">
+  </div>
+
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+  <button type="submit" id="b">Abschicken</button>
+  <p class="klein">Wir speichern nur Ihre Antworten und das Datum. Keine IP-Adresse, keine Cookies. Die Auswertung veröffentlichen wir nur zusammengefasst.</p>
+</form>
+
+<div class="danke" id="d">
+  <h1>Danke!</h1>
+  <p>Ihre Meinung ist angekommen. Sie hilft uns sehr.</p>
+  <p>Lieber direkt reden? 030 2807351 · <a href="mailto:seyffarthd@icloud.com">seyffarthd@icloud.com</a></p>
+  <p><a href="./">Mehr über AR-AWS lesen</a></p>
+</div>
+</div>
+<script>
+const ZIEL = "https://ar-hq.ortal-online.workers.dev/api/umfrage";
+const f = document.getElementById('f'), b = document.getElementById('b');
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const fd = new FormData(f), d = {};
+  for (const [k, v] of fd.entries()) {
+    if (!v) continue;
+    if (k === 'drueckt' || k === 'braucht' || k === 'unterstuetzen') (d[k] = d[k] || []).push(v); else d[k] = v;
+  }
+  b.disabled = true; b.textContent = 'Wird gesendet …';
+  try {
+    const r = await fetch(ZIEL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+    if (!r.ok) throw 0;
+    f.style.display = 'none'; document.getElementById('d').style.display = 'block'; scrollTo(0, 0);
+  } catch {
+    b.disabled = false; b.textContent = 'Abschicken';
+    alert('Das hat leider nicht geklappt. Bitte später nochmal versuchen oder einfach anrufen: 030 2807351');
+  }
+});
+</script>
+</body>
+</html>
