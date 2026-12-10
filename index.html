@@ -12,11 +12,11 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wiedervernässung Havelländisches Luch – AR-AWS · Win-win für Landwirte, Klima und Natur</title>
+  <title>Wiedervernässung Havelländisches Luch · AR-AWS</title>
   <meta name="description" content="Offenes Konzept zur Wiedervernässung des Havelländischen Luchs: Wasser in der Fläche halten, freiwillig und gefördert. Einstieg bis 100 % förderfähig, jährliche Prämie fürs Wasserhalten, bis 80 % Zuschuss für neue Nutzung. In Schutzgebieten nach den Vorgaben des Naturschutzes. Frei nutzbar (CC BY 4.0).">
   <link rel="canonical" href="https://inv3nt0r-web.github.io/ar-aws/">
-  <meta property="og:title" content="Das Luch wieder nass machen – und damit Geld verdienen">
-  <meta property="og:description" content="Wasser halten statt wegpumpen. Es heilt die Landschaft. Und es hält – nicht zehn Jahre, sondern Generationen. Offenes Konzept für das Havelländische Luch.">
+  <meta property="og:title" content="Das Luch wieder nass machen und damit Geld verdienen">
+  <meta property="og:description" content="Wasser halten statt wegpumpen. Es heilt die Landschaft. Und es hält, nicht zehn Jahre, sondern Generationen. Offenes Konzept für das Havelländische Luch.">
   <meta property="og:image" content="https://inv3nt0r-web.github.io/ar-aws/img/zukunft_elch.jpg">
   <meta property="og:url" content="https://inv3nt0r-web.github.io/ar-aws/">
   <meta property="og:type" content="article">
@@ -24,14 +24,14 @@
   <meta property="og:site_name" content="AR-AWS · Havelländisches Luch">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://inv3nt0r-web.github.io/ar-aws/img/zukunft_elch.jpg">
-  <meta name="citation_title" content="Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS): Renaturierung der historischen Luch-Wasserlandschaft – Konzept-Dossier v1.0">
+  <meta name="citation_title" content="Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS): Renaturierung der historischen Luch-Wasserlandschaft, Konzept-Dossier v1.0">
   <meta name="citation_author" content="Seyffarth, Daniel">
   <meta name="citation_publication_date" content="2026/10">
   <meta name="citation_doi" content="10.5281/zenodo.23521417">
   <meta name="citation_language" content="de">
   <meta name="citation_abstract_html_url" content="https://inv3nt0r-web.github.io/ar-aws/">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS)","alternativeHeadline":"Aquaponic Retention-Based Agricultural Water System – rewetting the Havelland fen (Brandenburg)","author":{"@type":"Person","name":"Daniel Seyffarth","address":"Berlin"},"datePublished":"2026-10","inLanguage":"de","license":"https://creativecommons.org/licenses/by/4.0/","identifier":"https://doi.org/10.5281/zenodo.23521417","sameAs":["https://doi.org/10.5281/zenodo.23521417"],"image":"https://inv3nt0r-web.github.io/ar-aws/luch.jpg","keywords":"Wiedervernässung, Paludikultur, Niedermoor, Havelland, Havelländisches Luch, Moorschutz, Schwimmbeete, Aquakultur, rewetting, paludiculture, fen peat"}
+  {"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS)","alternativeHeadline":"Aquaponic Retention-Based Agricultural Water System, rewetting the Havelland fen (Brandenburg)","author":{"@type":"Person","name":"Daniel Seyffarth","address":"Berlin"},"datePublished":"2026-10","inLanguage":"de","license":"https://creativecommons.org/licenses/by/4.0/","identifier":"https://doi.org/10.5281/zenodo.23521417","sameAs":["https://doi.org/10.5281/zenodo.23521417"],"image":"https://inv3nt0r-web.github.io/ar-aws/luch.jpg","keywords":"Wiedervernässung, Paludikultur, Niedermoor, Havelland, Havelländisches Luch, Moorschutz, Schwimmbeete, Aquakultur, rewetting, paludiculture, fen peat"}
   </script>
   <style>
     :root{
@@ -186,47 +186,44 @@
     .box .label{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss)}
     footer{border-top:1px solid var(--line);padding:30px 20px;text-align:center;color:var(--muted);font-family:system-ui,sans-serif;font-size:.8rem}
 
+
+    /* KURZ & KLAPPKÄSTEN */
+    .kurz details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 20px}
+    .kurz summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 0;font:600 1.05rem system-ui,sans-serif;color:#fff}
+    .kurz summary::-webkit-details-marker{display:none}
+    .kurz summary:after{content:"+";margin-left:auto;font-size:1.5rem;font-weight:400;color:var(--moss);transition:.2s}
+    .kurz details[open] summary:after{transform:rotate(45deg)}
+    .kurz details p{margin:0 0 14px;color:#d8e6de;font-size:1rem;line-height:1.6}
+    .kurz details p.note{font-size:.78rem}
+    .mehr-btn{display:block;margin:30px auto 0;border:1px solid var(--moss);background:transparent;color:var(--leaf);font:600 1rem system-ui,sans-serif;padding:12px 26px;border-radius:999px;cursor:pointer}
+    .mehr-btn:hover{background:var(--moss);color:#0c1712}
     @media(max-width:860px){.vs{grid-template-columns:1fr}.mosaic-wrap,.rules{grid-template-columns:1fr}.ba{aspect-ratio:16/9}.swaps{grid-template-columns:1fr}.big,.ring{grid-template-columns:1fr}.who{grid-template-columns:repeat(2,1fr)}.steps,.cap{grid-template-columns:1fr}.pillars{grid-template-columns:repeat(2,1fr)}.stage{aspect-ratio:16/9}body{font-size:17px}}
-  </style>
 </head>
 <body>
 
-<!-- ======================= HERO ======================= -->
 <header class="hero">
   <img class="scene" src="img/hero.jpg" alt="Nebliges Luch bei Sonnenaufgang mit Kranichen, Fischerkahn und Dorf auf dem Ländchen">
   <div class="veil"></div>
   <div class="copy">
-    <span class="eyebrow">Offenes Konzept · Havelland · AR-AWS</span>
-    <h1>Das Luch wieder nass machen –<br>und davon leben können.</h1>
-    <p class="lead">Wie aus entwässertem Niedermoor wieder eine lebendige Auen- und Wasserlandschaft wird, die sich für Landwirte lohnt und Klima und Natur hilft. <strong>Freiwillig, gefördert, Ihre Fläche bleibt Ihre.</strong></p>
-    <p class="lead" style="margin-top:14px;font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.01em;color:#fff">Es soll sich rechnen, genau das prüft der Pilot. Es heilt die Landschaft. Und es hält – nicht zehn Jahre, sondern Generationen.</p>
-    <div class="pills">
-      <div class="pill"><span>DOI</span><a href="https://doi.org/10.5281/zenodo.23521417" target="_blank" rel="noopener">10.5281/zenodo.23521417</a></div>
-      <div class="pill"><span>Lizenz</span>CC BY 4.0 – frei nutzbar</div>
-      <div class="pill"><span>Autor</span>Daniel Seyffarth, Berlin</div>
-      <div class="pill"><span>Träger</span>Gemeinnütziger Verein in Gründung · ehrenamtlich</div>
-    <div class="pills" style="margin-top:16px">
-      <a class="pill" href="https://ar-hq.ortal-online.workers.dev" style="background:#2f7d4f;color:#fff;border-color:#2f7d4f">🌱 Mitmachen im Verein</a>
-      <a class="pill" href="#landwirte">👩‍🌾 Für Landwirte &amp; Eigentümer</a>
-      <a class="pill" href="#winwin">💶 Zahlen &amp; Förderung</a>
-      <a class="pill" href="#natur">🦅 Natur &amp; Forschung</a>
-      <a class="pill" href="investoren.html">🤝 Partner &amp; Investoren</a>
+    <span class="eyebrow">Havelland · AR-AWS · Gemeinnütziger Verein in Gründung</span>
+    <h1>Das Luch wieder nass machen.<br>Und davon leben können.</h1>
+    <p class="lead">Wasser halten statt wegpumpen. <strong>Freiwillig, gefördert, Ihre Fläche bleibt Ihre.</strong></p>
+    <div class="pills" style="margin-top:22px">
+      <a class="pill" href="#kurz" style="background:#2f7d4f;color:#fff;border-color:#2f7d4f">👩‍🌾 Kurz erklärt</a>
+      <a class="pill" href="https://ar-hq.ortal-online.workers.dev">🌱 Mitmachen im Verein</a>
+      <a class="pill" href="investoren.html">🤝 Partner</a>
     </div>
   </div>
 </header>
 
-<!-- ======================= DAMALS / HEUTE / MORGEN ======================= -->
-<section class="block">
+<section class="block" style="padding-bottom:30px">
   <div class="wrap">
     <h2><small>Eine Landschaft, drei Zustände</small>Damals. Heute. Morgen.</h2>
-    <p class="intro">Vor 300 Jahren war das Havelländische Luch – heute rund 30.000 ha zwischen Nauen, Friesack und Rhinow – eine nasse Niederung aus Bruchwald, Röhricht und Fließen. Daraus ragten die <em>Ländchen</em> wie Inseln, man fuhr mit dem Boot. Dann kamen Kanäle, Gräben, Dränagen und Schöpfwerke. Klicken Sie sich durch:</p>
-
     <div class="tabs" role="tablist">
       <button class="on" data-s="0" role="tab">🌿 Um 1700</button>
       <button data-s="1" role="tab">🚜 Heute</button>
-      <button data-s="2" role="tab">💧 Morgen mit AR-AWS</button>
+      <button data-s="2" role="tab">💧 Morgen</button>
     </div>
-
     <div class="stage">
       <img class="on" src="img/damals.jpg" alt="Um 1700: Luch mit Fließen, Bruchwald, Dorf auf der Sandinsel und Fischer im Kahn">
       <img src="img/heute2.jpg" alt="Heute: ausgetrocknete Fläche vor dem Hof, Traktor im Staub">
@@ -234,31 +231,67 @@
       <span class="tag">Um 1700</span>
     </div>
     <div class="cap">
-      <div class="on"><b>Um 1700</b>Wasser in der Fläche. Torf wächst, speichert CO₂. Fisch, Heu und Rohr ernähren die Dörfer auf den Ländchen.</div>
-      <div><b>Heute</b>Wasser wird abgepumpt. Der Torf zerfällt, setzt CO₂ frei, der Boden sackt. In Trockenjahren brechen die Erträge ein.</div>
-      <div><b>Morgen</b>Wasser bleibt in der Fläche – und wird zur Einnahmequelle: Gemüse auf Schwimmbeeten, Fisch, Weide, Rohstoffe, Besucher.</div>
+      <div class="on"><b>Um 1700</b>Wasser in der Fläche. Fisch, Heu und Rohr ernähren die Dörfer.</div>
+      <div><b>Heute</b>Wasser wird abgepumpt. Der Boden sackt, Dürrejahre kosten die Ernte.</div>
+      <div><b>Morgen</b>Das Wasser bleibt und bringt Geld: Gemüse auf Schwimmbeeten, Weide, Rohstoffe.</div>
     </div>
-    <div class="box" style="margin-top:34px">
-      <span class="label">So sah das Luch vor 300 Jahren aus</span>
-      <p style="margin:8px 0 8px">Bis 1718 war das Havelländische Luch eine große Sumpflandschaft, aus der Sand- und Lehmplatten – die Ländchen und Horste – wie Inseln ragten. Auf ihnen stand dichter Wald, fast ununterbrochen von Spandau bis Friesack. Bei Fehrbellin und Friesack lagen Seen, die im Sommer zu Sumpfland zusammentrockneten; im Winter und Frühjahr stand vieles großflächig unter Wasser. Es war kein durchgehender See, sondern ein Mosaik aus offenem Wasser, Röhricht, Seggenwiesen und Bruchwald.</p>
-      <p style="margin:0">Zwischen 1718 und 1724 ließ König Friedrich Wilhelm I. das Luch mit dem Großen Havelländischen Hauptkanal und Hunderten Kilometern Gräben trockenlegen; die Komplexmelioration der DDR vertiefte die Entwässerung in den 1960er- bis 1980er-Jahren noch einmal.</p>
-      <p class="note" style="margin-top:8px">Quellen: Theodor Fontane, „Wanderungen durch die Mark Brandenburg – Havelland“; Landschaftsrahmenplan Landkreis Havelland; Heimatgeschichte zur Entwässerung des Luchs.</p>
-    </div>
+    <p class="note" style="margin-top:6px">Illustrationen, KI-gestützt erstellt.</p>
+  </div>
+</section>
 
+<section class="block kurz" id="kurz" style="padding-top:20px">
+  <div class="wrap" style="max-width:780px">
+    <h2><small>Kurz erklärt</small>Was steckt dahinter?</h2>
+    <details><summary>Warum jetzt?</summary>
+      <p>Der Boden sackt jedes Jahr weiter, die Pumpen laufen länger, Strom und Unterhalt werden immer teurer. Vielerorts werden Pumpen schon heute eingeschränkt.</p>
+      <p><strong>Das Wasser kommt so oder so zurück. Die Frage ist nur, ob es schadet oder nützt.</strong> Wir halten es gezielt dort, wo es Geld bringt, und halten Höfe und Dörfer trocken.</p>
+    </details>
+    <details><summary>Was hat mein Hof davon?</summary>
+      <p><strong>0 € für den Einstieg.</strong> Wasser halten ist bis zu 100 % förderfähig.</p>
+      <p><strong>Jedes Jahr eine Prämie</strong> je Hektar fürs Wasserhalten.</p>
+      <p><strong>Bis 80 % Zuschuss</strong> für neue Nutzungen wie Schwimmbeete oder Reet.</p>
+      <p>Sie bleiben Eigentümer und bestimmen das Tempo. Den Antrag machen wir mit.</p>
+      <p class="note">Nach Förderrichtlinien Brandenburg (u. a. Richtlinie Klima-Moorschutz investiv, Agrarumweltmaßnahme „Moorschonende Stauhaltung“), je nach Programm und Fläche. Keine Zusage, Ihre Rechnung machen wir gemeinsam.</p>
+    </details>
+    <details><summary>Wie funktioniert das?</summary>
+      <p>Die Förderung bezahlt den Umbau. Der Hof hält sein Wasser und verdient mit neuer Nutzung, zum Beispiel mit Gemüse auf Schwimmbeeten. Die Firma liefert die Technik, zum Patent angemeldet. Der Verein sorgt dafür, dass alles offen und fair bleibt.</p>
+      <p>Wir fangen klein an, ab etwa 5 ha, wissenschaftlich begleitet. Erst wenn es klappt, wird es größer. Die Einzelheiten erzählen wir gern im persönlichen Gespräch.</p>
+    </details>
+    <details><summary>Und die Natur?</summary>
+      <p>Großtrappe und Wiesenbrüter zuerst. In Schutzgebieten geht es nur um offenes, nasses Grünland, nach den Vorgaben des Naturschutzes. Schwimmbeete und neue Nutzungen sind für Flächen außerhalb von Schutzgebieten gedacht.</p>
+      <p>Nasser Boden hält das Wasser in der Region, kühlt im Sommer und speichert Kohlenstoff.</p>
+    </details>
+    <details><summary>Wer steckt dahinter?</summary>
+      <p>Die Initiative AR-AWS, ein gemeinnütziger Verein in Gründung. Daniel Seyffarth hat einige Jahre im Havelland gelebt und ein Jahr in einer LPG gearbeitet. Seitdem lässt ihn die Frage nicht los, wie man diese Landschaft heilen kann, so dass die Menschen dort davon profitieren.</p>
+      <p>Das Konzept ist frei nutzbar (CC BY 4.0). <a href="https://ar-hq.ortal-online.workers.dev">Zum Verein →</a></p>
+    </details>
+    <p style="margin-top:22px;text-align:center"><a class="cta" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%3A%20Fl%C3%A4che%20f%C3%BCr%20den%20Pilot">✉️ Fläche anbieten</a><a class="cta alt" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%3A%20Frage">Erst mal nur fragen</a></p>
+    <button class="mehr-btn" onclick="document.getElementById('mehr').hidden=false;this.remove();document.getElementById('mehr').scrollIntoView({behavior:'smooth'})">Alles lesen ↓</button>
+  </div>
+</section>
+
+<div id="mehr" hidden>
+<section class="block" style="padding-top:40px">
+  <div class="wrap">
     <h3 class="sub3" style="margin-top:44px">Das Konzept in 27 Sekunden</h3>
-    <div style="display:flex;justify-content:center;margin:14px 0 6px"><iframe src="https://www.youtube-nocookie.com/embed/Tkhs0QQ4a4k?rel=0&amp;playsinline=1" referrerpolicy="strict-origin-when-cross-origin" title="Das Moor wieder nass machen – und mehr verdienen als heute" style="width:100%;max-width:340px;aspect-ratio:9/16;border:0;border-radius:14px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <div style="display:flex;justify-content:center;margin:14px 0 6px"><iframe src="https://www.youtube-nocookie.com/embed/Tkhs0QQ4a4k?rel=0&amp;playsinline=1" referrerpolicy="strict-origin-when-cross-origin" title="Das Moor wieder nass machen, und mehr verdienen als heute" style="width:100%;max-width:340px;aspect-ratio:9/16;border:0;border-radius:14px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     <h3 class="sub3" style="margin-top:44px">Zeitreise in 20 Sekunden: damals, heute, morgen</h3>
     <video src="img/zeitreise.mp4" poster="img/zeitreise_poster.jpg" autoplay muted loop playsinline style="width:100%;border-radius:12px;display:block"></video>
     <p class="note" style="margin-top:4px">Illustrationen, KI-gestützt erstellt.</p>
-    <h3 class="sub3" style="margin-top:44px">Vorher / Nachher – Regler ziehen</h3>
+    <h3 class="sub3" style="margin-top:44px">Vorher / Nachher: Regler ziehen</h3>
     <div class="ba" id="ba">
       <img src="img/morgen2.jpg" alt="Morgen mit AR-AWS">
       <div class="ba-top"><img src="img/heute2.jpg" alt="Heute entwässert"></div>
       <div class="ba-line"></div>
       <span class="ba-l">Heute</span><span class="ba-r">Morgen</span>
       <input type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Regler">
-    </div
->
+    </div>
+    <div class="box" style="margin-top:34px">
+      <span class="label">So sah das Luch vor 300 Jahren aus</span>
+      <p style="margin:8px 0 8px">Bis 1718 war das Havelländische Luch eine große Sumpflandschaft, aus der Sand- und Lehmplatten, die Ländchen und Horste, wie Inseln ragten. Auf ihnen stand dichter Wald, fast ununterbrochen von Spandau bis Friesack. Bei Fehrbellin und Friesack lagen Seen, die im Sommer zu Sumpfland zusammentrockneten; im Winter und Frühjahr stand vieles großflächig unter Wasser. Es war kein durchgehender See, sondern ein Mosaik aus offenem Wasser, Röhricht, Seggenwiesen und Bruchwald.</p>
+      <p style="margin:0">Zwischen 1718 und 1724 ließ König Friedrich Wilhelm I. das Luch mit dem Großen Havelländischen Hauptkanal und Hunderten Kilometern Gräben trockenlegen; die Komplexmelioration der DDR vertiefte die Entwässerung in den 1960er- bis 1980er-Jahren noch einmal.</p>
+      <p class="note" style="margin-top:8px">Quellen: Theodor Fontane, „Wanderungen durch die Mark Brandenburg, Havelland“; Landschaftsrahmenplan Landkreis Havelland; Heimatgeschichte zur Entwässerung des Luchs.</p>
+    </div>
   </div>
 </section>
 
@@ -267,22 +300,11 @@
   <div class="wrap">
     <div class="box" style="border-color:var(--moss);padding:28px 30px">
       <span class="label">Leitbild</span>
-      <p style="font-size:1.25rem;line-height:1.6;color:#fff;margin:10px 0 12px"><strong>Diesmal mit der Natur – nicht gegen sie.</strong></p>
-      <p style="margin:0 0 8px">Die Trockenlegung des Luchs war ein gewaltiger Kraftakt gegen die Natur: Gräben, Dränagen, Pumpen. Sie brachte Ertrag – und auf Dauer Torfschwund, Dürre und sinkende Erträge. AR-AWS kostet am Anfang auch Arbeit. Doch danach arbeitet die Natur mit: Wasser bleibt, wo man es lässt. Pflanzen filtern es, Weidetiere halten die Landschaft offen, der Torf wächst wieder. Wenig Kraft, große Wirkung.</p>
-      <p style="margin:0 0 8px">So wird repariert, was die Entwässerung kaputt gemacht hat – <strong>nicht als Pflaster für ein paar Jahre, sondern als Weg in die Zukunft.</strong></p>
-      <p style="margin:0">Und diesmal wird vorher geprüft: erst ein kleiner, wissenschaftlich begleiteter Pilot – dann die Fläche.</p>
+      <p style="font-size:1.25rem;line-height:1.6;color:#fff;margin:10px 0 12px"><strong>Diesmal mit der Natur, nicht gegen sie.</strong></p>
+      <p style="margin:0 0 8px">Die Trockenlegung des Luchs war ein gewaltiger Kraftakt gegen die Natur: Gräben, Dränagen, Pumpen. Sie brachte Ertrag, und auf Dauer Torfschwund, Dürre und sinkende Erträge. AR-AWS kostet am Anfang auch Arbeit. Doch danach arbeitet die Natur mit: Wasser bleibt, wo man es lässt. Pflanzen filtern es, Weidetiere halten die Landschaft offen, der Torf wächst wieder. Wenig Kraft, große Wirkung.</p>
+      <p style="margin:0 0 8px">So wird repariert, was die Entwässerung kaputt gemacht hat, <strong>nicht als Pflaster für ein paar Jahre, sondern als Weg in die Zukunft.</strong></p>
+      <p style="margin:0">Und diesmal wird vorher geprüft: erst ein kleiner, wissenschaftlich begleiteter Pilot, dann die Fläche.</p>
     </div>
-    <p style="margin:18px 0 0;padding:14px 16px;border-left:4px solid #2f7d4f;background:#f2f7f3;border-radius:8px;line-height:1.55"><b>So greift alles ineinander</b><br>Die Förderung bezahlt den Umbau. Der Hof hält sein Wasser und verdient mit neuer Nutzung, zum Beispiel mit Gemüse auf Schwimmbeeten. Die Firma liefert die Technik, zum Patent angemeldet. Der Verein sorgt dafür, dass alles offen und fair bleibt. <b>So kann aus nassen Flächen ein neues Standbein für die ganze Region werden.</b></p>
-  </div>
-</section>
-
-<!-- ======================= WARUM JETZT ======================= -->
-<section class="block" style="padding:56px 0 0">
-  <div class="wrap">
-    <h2><small>Warum jetzt</small>Das Wasser kommt so oder so zurück.</h2>
-    <p class="intro">Seit 300 Jahren wird das Luch trocken gepumpt. Doch die Rechnung geht nicht mehr auf: Der Torf sackt jedes Jahr weiter, die Gräben müssen tiefer, die Schöpfwerke laufen länger – und Strom und Unterhalt werden für die Verbände kaum noch bezahlbar. Vielerorts in Brandenburg werden Pumpen schon heute eingeschränkt oder abgeschaltet. Dann wird aus Acker nasse Wiese, Keller laufen voll – und niemand hat einen Plan.</p>
-    <p class="intro"><strong>Die Frage ist nicht mehr, ob das Luch wieder nass wird – sondern ob uns das Wasser schadet oder nützt.</strong> AR-AWS ist der Plan dafür: Wasser gezielt halten, wo es Geld bringt. Höfe und Dörfer trocken halten, wo Menschen wohnen.</p>
-    <p class="quote" style="margin-top:22px">Mit Ton hat man das Luch trockengelegt – mit Ton machen wir es wieder dicht.</p>
   </div>
 </section>
 
@@ -290,9 +312,9 @@
 <section class="block" style="padding:34px 0 0">
   <div class="wrap">
     <h2><small>Anerkennung</small>Die Bauern sind das Herz dieser Landschaft.</h2>
-    <p class="intro">Seit Generationen ernähren die Bauern im Havelland das Land – auf Böden, die ihnen andere trockengelegt haben: zuerst der preußische König ab 1718, später die Komplexmelioration der DDR. Sie haben das Beste daraus gemacht, mit harter Arbeit und viel Wissen. Dafür verdienen sie Respekt und Anerkennung.</p>
-    <p class="intro">Heute tragen sie die Folgen: sinkende Böden, Dürrejahre, steigende Kosten, immer neue Auflagen. Die Bauernproteste haben gezeigt, wie groß die Not ist – und jedes Jahr geben weitere kleine Höfe auf. So kann es nicht weitergehen.</p>
-    <p class="intro"><strong>AR-AWS ist kein Verbot und keine Auflage, sondern ein Angebot:</strong> eine neue Perspektive für Höfe auf Moorböden – mit stabilem Einkommen, Förderung für den Umbau und einer Landschaft, auf die man wieder stolz sein kann. Gemeinsam mit den Landwirten – denn niemand kennt das Land besser als sie.</p>
+    <p class="intro">Seit Generationen ernähren die Bauern im Havelland das Land, auf Böden, die ihnen andere trockengelegt haben: zuerst der preußische König ab 1718, später die Komplexmelioration der DDR. Sie haben das Beste daraus gemacht, mit harter Arbeit und viel Wissen. Dafür verdienen sie Respekt und Anerkennung.</p>
+    <p class="intro">Heute tragen sie die Folgen: sinkende Böden, Dürrejahre, steigende Kosten, immer neue Auflagen. Die Bauernproteste haben gezeigt, wie groß die Not ist, und jedes Jahr geben weitere kleine Höfe auf. So kann es nicht weitergehen.</p>
+    <p class="intro"><strong>AR-AWS ist kein Verbot und keine Auflage, sondern ein Angebot:</strong> eine neue Perspektive für Höfe auf Moorböden, mit stabilem Einkommen, Förderung für den Umbau und einer Landschaft, auf die man wieder stolz sein kann. Gemeinsam mit den Landwirten, denn niemand kennt das Land besser als sie.</p>
   </div>
 </section>
 
@@ -303,8 +325,8 @@
     <div class="quote" style="font-style:normal;font-size:1.05rem;line-height:1.75">
       <p style="margin:0 0 10px">Ich habe einige Jahre im Havelland gelebt, unter anderem in Buckow bei Nennhausen, mitten im Luch. In der Zeit habe ich auch ein Jahr in einer LPG gearbeitet. Immer weniger Felder werden bestellt, Läden machen zu, Busse fahren selten.</p>
       <p style="margin:0 0 10px">Dort habe ich aus nächster Nähe gesehen, womit die Bauern kämpfen: mit Böden, die jedes Jahr weiter absacken, mit Sommern, in denen die Ernte vertrocknet, mit Gräben und Pumpen, die nie zur Ruhe kommen.</p>
-      <p style="margin:0">Seitdem lässt mich die Frage nicht los, wie man diese Landschaft heilen kann – mit Wasser, mit heimischen Pflanzen, mit Wäldern und Säumen, die von selbst zurückkehren – und so, dass die Menschen, die dort leben und arbeiten, davon profitieren. AR-AWS ist meine Antwort darauf.</p>
-      <p style="margin:12px 0 0;color:var(--muted);font-size:.9rem">– Daniel Seyffarth</p>
+      <p style="margin:0">Seitdem lässt mich die Frage nicht los, wie man diese Landschaft heilen kann, mit Wasser, mit heimischen Pflanzen, mit Wäldern und Säumen, die von selbst zurückkehren, und so, dass die Menschen, die dort leben und arbeiten, davon profitieren. AR-AWS ist meine Antwort darauf.</p>
+      <p style="margin:12px 0 0;color:var(--muted);font-size:.9rem">Daniel Seyffarth</p>
     </div>
   </div>
 </section>
@@ -323,36 +345,36 @@
       <div style="font:700 1.05rem system-ui;margin-top:6px">Wasser halten bis 100 % gefördert. Jedes Jahr Prämie dafür. Bis 80 % Zuschuss für neue Nutzung. Freiwillig, Ihre Fläche bleibt Ihre.</div>
       <p class="note" style="margin:8px 0 0">* Nach Förderrichtlinien Brandenburg (u. a. Richtlinie Klima-Moorschutz investiv, Agrarumweltmaßnahme „Moorschonende Stauhaltung“), je nach Programm und Fläche. Keine Zusage, Ihre Rechnung machen wir gemeinsam.</p>
     </div>
-    <p class="intro" style="margin-top:18px"><b>Sie bleiben Eigentümer, Sie entscheiden – und Sie sind auf der sicheren Seite.</b> Wir beantragen die Fördermittel für Planung und Umbau, Sie bestimmen das Tempo, und die Laufzeit legen wir vorher gemeinsam und verbindlich fest.</p>
+    <p class="intro" style="margin-top:18px"><b>Sie bleiben Eigentümer, Sie entscheiden, und Sie sind auf der sicheren Seite.</b> Wir beantragen die Fördermittel für Planung und Umbau, Sie bestimmen das Tempo, und die Laufzeit legen wir vorher gemeinsam und verbindlich fest.</p>
     <div class="rules" style="margin-top:14px">
-      <div><b>Stufe 1 kostet Sie nichts</b><span>Alte Dränagen werden mit ungebrannten Lehmstopfen verschlossen – förderfähig mit bis zu 100 % über das Land Brandenburg. Den Antrag übernehmen wir. Das Wasser bleibt in Ihrem Boden statt im Graben.</span></div>
+      <div><b>Stufe 1 kostet Sie nichts</b><span>Alte Dränagen werden mit ungebrannten Lehmstopfen verschlossen, förderfähig mit bis zu 100 % über das Land Brandenburg. Den Antrag übernehmen wir. Das Wasser bleibt in Ihrem Boden statt im Graben.</span></div>
       <div><b>Jedes Jahr eine Prämie</b><span>Fürs Wasserhalten gibt es eine jährliche Prämie je Hektar (Agrarumweltmaßnahme „Moorschonende Stauhaltung“). Für neue Nutzungen wie Schwimmbeete oder Reet bis 80 % Zuschuss, bis 500.000 € je Vorhaben.</span></div>
       <div><b>Weniger Kosten, weniger Risiko</b><span>Keine Pumpen, weniger Grabenräumung. Im Dürresommer bleibt das Gras länger grün, der Boden sackt nicht weiter ab.</span></div>
     </div>
     <div class="rules" style="margin-top:12px">
-      <div><b>Klein anfangen</b><span>Ab etwa 5 ha. Eine Nutzungsvereinbarung über 5 Jahre reicht – Sie müssen nichts verkaufen.</span></div>
+      <div><b>Klein anfangen</b><span>Ab etwa 5 ha. Eine Nutzungsvereinbarung über 5 Jahre reicht, Sie müssen nichts verkaufen.</span></div>
       <div><b>Zusatzeinnahmen</b><span>Förderung für den Umbau, CO₂-Zertifikate, GAP-Zahlungen für nasses Grünland: je nach Fläche möglich, nicht alles lässt sich kombinieren.</span></div>
-      <div><b>Ehrlich gesagt</b><span>Die Fläche wird nasser, die Bewirtschaftung ändert sich. Darum Schritt für Schritt, wissenschaftlich begleitet – und erst, wenn klar ist, wovon man lebt.</span></div>
+      <div><b>Ehrlich gesagt</b><span>Die Fläche wird nasser, die Bewirtschaftung ändert sich. Darum Schritt für Schritt, wissenschaftlich begleitet, und erst, wenn klar ist, wovon man lebt.</span></div>
     </div>
 
     <h3 class="sub3" style="margin-top:38px">Sie wollen gar nicht mehr selbst anbauen?</h3>
     <p class="intro" style="margin-top:8px">Viele Höfe im Luch kennen das: Der Nachfolger fehlt, die Arbeit wird nicht weniger, der Acker bringt immer weniger. Dann muss die Fläche nicht brachliegen oder an den Nächstbesten gehen. Sie wählen, wie viel Sie selbst machen wollen:</p>
     <div class="rules" style="margin-top:12px">
       <div><b>Weg 1 · Selbst weitermachen</b><span>Sie bewirtschaften mit: Weide, Reet, Schwimmbeete. Planung, Förderanträge und Vermarktung nach Berlin machen wir gemeinsam.</span></div>
-      <div><b>Weg 2 · Verpachten</b><span>Sie stellen die Fläche zur Verfügung – ohne eigene Arbeit. Pacht oder Beteiligung am Ertrag: Wir finden gemeinsam eine faire Lösung. Sie bleiben Eigentümer.</span></div>
-      <div><b>Weg 3 · Nur Wasser halten</b><span>Die Dränagen werden geschlossen, Sie nutzen die Fläche weiter als Grünland – oder geben nur die Mahd ab. Der kleinste Schritt, ganz ohne Umbau.</span></div>
+      <div><b>Weg 2 · Verpachten</b><span>Sie stellen die Fläche zur Verfügung, ohne eigene Arbeit. Pacht oder Beteiligung am Ertrag: Wir finden gemeinsam eine faire Lösung. Sie bleiben Eigentümer.</span></div>
+      <div><b>Weg 3 · Nur Wasser halten</b><span>Die Dränagen werden geschlossen, Sie nutzen die Fläche weiter als Grünland, oder geben nur die Mahd ab. Der kleinste Schritt, ganz ohne Umbau.</span></div>
     </div>
-    <p class="intro" style="margin-top:12px">Jeder Weg ist ein Gewinn für die Fläche: Der Torf hört auf zu schwinden, der Boden behält seinen Wert – <strong>für Sie, für Ihre Kinder, für die nächste Generation.</strong></p>
-    <div style="border-left:4px solid #b07b2c;background:var(--panel2);border-radius:8px;padding:14px 18px;margin-top:18px"><b>🦅 In Schutzgebieten gilt: Großtrappe und Wiesenbrüter zuerst.</b><br>Im Naturschutz- und Vogelschutzgebiet Havelländisches Luch geht es nur um offenes, nasses Grünland – nach den Vorgaben des Naturschutzes und in Abstimmung mit der Staatlichen Vogelschutzwarte. Dort gibt es keine Schwimmbeete, keine Paludikultur-Anbauflächen, keinen Reis und keine Hecken. Schwimmbeete, Reet und neue Nutzungen sind für Flächen außerhalb von Schutzgebieten gedacht.</div>
-    <p style="margin-top:16px"><a class="cta" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%20%E2%80%93%20Fl%C3%A4che%20f%C3%BCr%20den%20Pilot">✉️ Fläche anbieten – auch zur Pacht</a><a class="cta alt" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%20%E2%80%93%20Frage">Erst mal nur fragen</a></p>
+    <p class="intro" style="margin-top:12px">Jeder Weg ist ein Gewinn für die Fläche: Der Torf hört auf zu schwinden, der Boden behält seinen Wert, <strong>für Sie, für Ihre Kinder, für die nächste Generation.</strong></p>
+    <div style="border-left:4px solid #b07b2c;background:var(--panel2);border-radius:8px;padding:14px 18px;margin-top:18px"><b>🦅 In Schutzgebieten gilt: Großtrappe und Wiesenbrüter zuerst.</b><br>Im Naturschutz- und Vogelschutzgebiet Havelländisches Luch geht es nur um offenes, nasses Grünland, nach den Vorgaben des Naturschutzes und in Abstimmung mit der Staatlichen Vogelschutzwarte. Dort gibt es keine Schwimmbeete, keine Paludikultur-Anbauflächen, keinen Reis und keine Hecken. Schwimmbeete, Reet und neue Nutzungen sind für Flächen außerhalb von Schutzgebieten gedacht.</div>
+    <p style="margin-top:16px"><a class="cta" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%20%E2%80%93%20Fl%C3%A4che%20f%C3%BCr%20den%20Pilot">✉️ Fläche anbieten, auch zur Pacht</a><a class="cta alt" href="mailto:seyffarthd@icloud.com?subject=AR-AWS%20%E2%80%93%20Frage">Erst mal nur fragen</a></p>
   </div>
 </section>
 
 <!-- ======================= WIN-WIN ======================= -->
 <section class="block winwin" id="winwin">
   <div class="wrap">
-    <h2><small>Förderung</small>Win-win: Wasser halten lohnt sich – diesmal <em>mit</em> der Natur.</h2>
-    <p class="intro">Die Entwässerung hat die Landschaft produktiv gemacht – auf Kosten von Boden, Wasser und Klima. AR-AWS dreht das um. Das Land Brandenburg fördert genau das:</p>
+    <h2><small>Förderung</small>Wasser halten lohnt sich. Diesmal <em>mit</em> der Natur.</h2>
+    <p class="intro">Die Entwässerung hat die Landschaft produktiv gemacht, auf Kosten von Boden, Wasser und Klima. AR-AWS dreht das um. Das Land Brandenburg fördert genau das:</p>
     <div class="stats" style="margin-top:16px">
       <div class="stat"><b>0 €</b><span>für den Einstieg: Wasser halten ist bis zu 100 % förderfähig (Richtlinie Klima-Moorschutz investiv)</span></div>
       <div class="stat"><b>jährlich</b><span>eine Prämie je Hektar fürs Wasserhalten (Agrarumweltmaßnahme „Moorschonende Stauhaltung“)</span></div>
@@ -363,39 +385,39 @@
 
     <h3 class="sub3" style="margin-top:40px">Wasser für die ganze Region</h3>
     <div class="rules" style="margin-top:12px">
-      <div><b>Grundwasser steigt</b><span>Wasser bleibt in der Fläche, statt über Gräben und Pumpen in die Havel abzufließen – Brunnen, Bäche und Seen ringsum profitieren.</span></div>
-      <div><b>Kühlere Sommer</b><span>Nasse Flächen verdunsten Wasser und kühlen die Landschaft spürbar – an heißen Tagen um mehrere Grad gegenüber trockenem Acker.</span></div>
+      <div><b>Grundwasser steigt</b><span>Wasser bleibt in der Fläche, statt über Gräben und Pumpen in die Havel abzufließen, Brunnen, Bäche und Seen ringsum profitieren.</span></div>
+      <div><b>Kühlere Sommer</b><span>Nasse Flächen verdunsten Wasser und kühlen die Landschaft spürbar, an heißen Tagen um mehrere Grad gegenüber trockenem Acker.</span></div>
       <div><b>Dürrefest</b><span>Fällt der Wasserstand im Sommer, setzen die Schwimmbeete auf dem Grund auf und holen sich das Wasser aus dem Boden; steigt er, schwimmen sie wieder.</span></div>
     </div>
-    <p class="intro" style="margin-top:12px">Viele solche Flächen zusammen können den regionalen Wasserkreislauf wieder stärken – gerade jetzt, wo Brandenburg austrocknet.</p>
+    <p class="intro" style="margin-top:12px">Viele solche Flächen zusammen können den regionalen Wasserkreislauf wieder stärken, gerade jetzt, wo Brandenburg austrocknet.</p>
 
     <h3 class="sub3" style="margin-top:40px">Dauerbaustelle oder Selbstläufer?</h3>
     <div class="vs">
-      <div class="vs-a"><b>Entwässerung heute – eine Spirale ohne Ende</b>
+      <div class="vs-a"><b>Entwässerung heute: eine Spirale ohne Ende</b>
         <ul>
           <li>Der Boden muss trocken bleiben, damit schwere Maschinen nicht einsinken</li>
           <li>Fremde Kulturen wie Mais brauchen trockenen Boden, Dünger und ständiges Nachregulieren</li>
           <li>Gräben müssen immer wieder geräumt werden</li>
-          <li>Schöpfwerke pumpen Jahr für Jahr – mit Strom und Wartung</li>
+          <li>Schöpfwerke pumpen Jahr für Jahr, mit Strom und Wartung</li>
           <li>Der Torf sackt, also muss tiefer entwässert werden</li>
           <li>Das Grundwasser sinkt weiter, Dürrejahre kosten die Ernte</li>
           <li>Dränagen altern und müssen erneuert werden</li>
         </ul>
       </div>
-      <div class="vs-b"><b>AR-AWS – einmal bauen, dann arbeitet die Natur</b>
+      <div class="vs-b"><b>AR-AWS: einmal bauen, dann arbeitet die Natur</b>
         <ul>
-          <li>Wasser wird gehalten, nicht weggepumpt – ein Stauwehr statt Pumpen</li>
+          <li>Wasser wird gehalten, nicht weggepumpt, ein Stauwehr statt Pumpen</li>
           <li>Die Weidetiere pflegen das Grünland</li>
           <li>Pflanzen reinigen das Wasser, das Wasser hält Nährstoffe in der Fläche</li>
           <li>Der Torf wächst wieder, statt zu verschwinden</li>
-          <li>Geerntet wird vom Steg und vom Boot – keine schweren Maschinen auf weichem Boden</li>
-          <li>Regionale, angepasste Kulturen statt Mais – ohne Kunstdünger</li>
+          <li>Geerntet wird vom Steg und vom Boot, keine schweren Maschinen auf weichem Boden</li>
+          <li>Regionale, angepasste Kulturen statt Mais, ohne Kunstdünger</li>
           <li>Deutlich weniger Dürreausfälle: Bei Niedrigwasser setzen die Beete auf und holen sich das Wasser aus dem Boden</li>
           <li>Wenig Unterhalt: Deiche und Stauanlagen kontrollieren, mähen, Beete umsetzen</li>
         </ul>
       </div>
     </div>
-    <p class="intro" style="margin-top:14px">Dazu kommen Förderung für den Umbau, stabile Erträge auch in Dürrejahren, ein gutes Ansehen in der Region – und die Rolle als Pionier, der zeigt, wie es geht.</p>
+    <p class="intro" style="margin-top:14px">Dazu kommen Förderung für den Umbau, stabile Erträge auch in Dürrejahren, ein gutes Ansehen in der Region, und die Rolle als Pionier, der zeigt, wie es geht.</p>
 
     <div class="streams">
       <span>🥬 Brunnenkresse & Gemüse von Schwimmbeeten</span><span>🐃 Wasserbüffel- & Rinderweide</span><span>🌾 GAP-Förderung bleibt erhalten</span><span>💶 ANK- & Moorbodenschutz-Programme</span><span>🏗️ Rohrkolben & Schilf als Bau- und Dämmstoff</span><span>🚣 Führungen, Bildung, Forschung</span><span>🥡 Berliner Markt in Reichweite</span>
@@ -403,8 +425,8 @@
 
     <div class="who">
       <div><div class="ico">👩‍🌾</div><b>Landwirte</b><p>Stabile Einnahmen auch in Dürrejahren, neue Produkte, Förderung für den Umbau.</p></div>
-      <div><div class="ico">🌍</div><b>Klima</b><p>Nasser Torf hört auf zu zerfallen – entwässerte Moore gehören zu den größten CO₂-Quellen der Landwirtschaft.</p></div>
-      <div><div class="ico">🦢</div><b>Natur</b><p>Röhricht, offenes Wasser und nasse Säume: Lebensraum für Kraniche, Amphibien, Wildbienen – und offene Flächen für Wiesenvögel.</p></div>
+      <div><div class="ico">🌍</div><b>Klima</b><p>Nasser Torf hört auf zu zerfallen, entwässerte Moore gehören zu den größten CO₂-Quellen der Landwirtschaft.</p></div>
+      <div><div class="ico">🦢</div><b>Natur</b><p>Röhricht, offenes Wasser und nasse Säume: Lebensraum für Kraniche, Amphibien, Wildbienen, und offene Flächen für Wiesenvögel.</p></div>
       <div><div class="ico">💧</div><b>Wasser</b><p>Wasser bleibt in der Region, Grundwasser steigt, Hochwasser wird gepuffert.</p></div>
       <div><div class="ico">🏡</div><b>Region</b><p>Bootswege, Ländchen, Hofläden: eine Landschaft, die man wieder erleben will.</p></div>
     </div>
@@ -424,15 +446,15 @@
         <text x="100" y="118" text-anchor="middle" font-family="system-ui" font-size="11" fill="#9db4a8">Pilotkern</text>
       </svg>
       <div class="legend">
-        <div><span class="dot" style="background:#6fbf8f"></span><p><b>≈ 70 % Paludikultur.</b> Nasses Grünland mit Beweidung, Rohrkolben, Seggen – bleibt nach GAP förderfähig.</p></div>
-        <div><span class="dot" style="background:#5fa3c4"></span><p><b>≈ 20 % offenes Wasser</b> – dort, wo es sich von selbst wieder sammelt. Heimische Fische wandern über die Gräben von selbst ein. Darauf Schwimmbeete im Rotationsmosaik – per Seilzug oder kleinem Arbeitsboot. Mindestens 60–70 % der Wasserfläche bleiben als Lichtfenster frei.</p></div>
+        <div><span class="dot" style="background:#6fbf8f"></span><p><b>≈ 70 % Paludikultur.</b> Nasses Grünland mit Beweidung, Rohrkolben, Seggen, bleibt nach GAP förderfähig.</p></div>
+        <div><span class="dot" style="background:#5fa3c4"></span><p><b>≈ 20 % offenes Wasser</b>, dort, wo es sich von selbst wieder sammelt. Heimische Fische wandern über die Gräben von selbst ein. Darauf Schwimmbeete im Rotationsmosaik, per Seilzug oder kleinem Arbeitsboot. Mindestens 60-70 % der Wasserfläche bleiben als Lichtfenster frei.</p></div>
         <div><span class="dot" style="background:#d8bf8a"></span><p><b>≈ 10 % Ländchen &amp; Horste.</b> Die natürlichen, trockeneren Erhebungen tragen Wege, Anleger und Hof. Erlen, Weiden und Hecken kehren an den Rändern von selbst zurück.</p></div>
       </div>
     </div>
 
     <figure>
       <img class="photo-band" style="margin:0" src="img/bueffel.jpg" alt="Wasserbüffel grasen im nebligen, nassen Grünland" loading="lazy">
-      <figcaption>Paludikultur: Wasserbüffel pflegen das nasse Grünland – und liefern Fleisch und Einkommen.</figcaption>
+      <figcaption>Paludikultur: Wasserbüffel pflegen das nasse Grünland, und halten die Landschaft offen.</figcaption>
     </figure>
 
     <figure>
@@ -441,10 +463,10 @@
     </figure>
 
     <h3 class="sub3" style="margin-top:34px">Lehm statt Bagger</h3>
-    <p class="intro" style="margin-top:-8px;font-size:.95rem">Viele alte Dränagen bestehen aus gebrannten Tonrohren. Statt sie mühsam auszugraben, werden sie mit gepressten, ungebrannten Lehmstopfen verschlossen – hergestellt aus Baustellenaushub, wie es Berliner Start-ups heute schon für Lehmsteine tun.</p>
+    <p class="intro" style="margin-top:-8px;font-size:.95rem">Viele alte Dränagen bestehen aus gebrannten Tonrohren. Statt sie mühsam auszugraben, werden sie mit gepressten, ungebrannten Lehmstopfen verschlossen, hergestellt aus Baustellenaushub, wie es Berliner Start-ups heute schon für Lehmsteine tun.</p>
     <div class="steps">
-      <div class="step"><b>Pilotkern</b><em>≈ 10 ha · ca. 2 Jahre bis Regelbetrieb</em><p>Das Wasser kehrt dorthin zurück, wo es von Natur aus hingehört – in Senken, alte Torfstiche und Gräben. Wir arbeiten mit den Flächen, wie sie sich einstellen: Schwimmbeete, Weide und Paludikultur, wissenschaftlich begleitet. Die alten Dränrohre bleiben im Boden: Sie werden nur an den richtigen Stellen mit genormten Lehmstopfen verschlossen – günstig, ohne Rohre auszugraben.</p></div>
-      <div class="step"><b>Erweiterung</b><em>50–300 ha</em><p>Angrenzende Flächen schließen an; Module teilen sich Deiche und Gräben – die Investition je Modul sinkt um 15–30 %.</p></div>
+      <div class="step"><b>Pilotkern</b><em>≈ 10 ha · ca. 2 Jahre bis Regelbetrieb</em><p>Das Wasser kehrt dorthin zurück, wo es von Natur aus hingehört, in Senken, alte Torfstiche und Gräben. Wir arbeiten mit den Flächen, wie sie sich einstellen: Schwimmbeete, Weide und Paludikultur, wissenschaftlich begleitet. Die alten Dränrohre bleiben im Boden: Sie werden nur an den richtigen Stellen mit genormten Lehmstopfen verschlossen, günstig, ohne Rohre auszugraben.</p></div>
+      <div class="step"><b>Erweiterung</b><em>50-300 ha</em><p>Angrenzende Flächen schließen an; Module teilen sich Deiche und Gräben, das spart Kosten.</p></div>
       <div class="step"><b>Ganzes Gebiet</b><em>Einzugsgebiet</em><p>Schöpfwerke gehen außer Betrieb, Hauptgräben werden angehoben, die Fließe kehren zurück.</p></div>
     </div>
   </div>
@@ -454,7 +476,7 @@
 <section class="block" style="padding-top:10px">
   <div class="wrap">
     <h2><small>Schwimmbeete · Draufsicht</small>Das Lichtfenster-Mosaik</h2>
-    <p class="intro">Die Schwimmbeete liegen nicht starr in Reih und Glied. Von oben gesehen bilden sie ein lockeres Mosaik – und dieses Muster wird <strong>Woche für Woche neu gemischt</strong>. So bekommt jede Stelle im Wasser regelmäßig wieder Sonne: Wasserpflanzen, Algen und Fische unter den Beeten bleiben gesund, der Teichgrund verödet nicht.</p>
+    <p class="intro">Die Schwimmbeete liegen nicht starr in Reih und Glied. Von oben gesehen bilden sie ein lockeres Mosaik, und dieses Muster wird <strong>Woche für Woche neu gemischt</strong>. So bekommt jede Stelle im Wasser regelmäßig wieder Sonne: Wasserpflanzen, Algen und Fische unter den Beeten bleiben gesund, der Teichgrund verödet nicht.</p>
     <div class="mosaic-wrap">
       <figure style="margin:0">
         <img src="img/mosaik_luft.jpg" alt="Luftbild: Schwimmbeete im Mosaik auf einer Wasserfläche im Luch, dazwischen ein kleines Arbeitsboot" loading="lazy" style="aspect-ratio:16/9;object-fit:cover">
@@ -467,19 +489,19 @@
       </div>
     </div>
     <div class="rules">
-      <div><b>max. 30–40 %</b><span>der Wasserfläche sind mit Beeten belegt – mindestens 60–70 % bleiben offen.</span></div>
+      <div><b>max. 30-40 %</b><span>der Wasserfläche sind mit Beeten belegt, mindestens 60-70 % bleiben offen.</span></div>
       <div><b>max. 2 Wochen</b><span>darf eine Stelle des Grundes am Stück im Schatten liegen, dann wird gewechselt.</span></div>
       <div><b>Seil oder Boot</b><span>Die Beete laufen an Leitseilen oder werden mit einem kleinen Arbeitsboot umgesetzt.</span></div>
     </div>
-    <div class="box" style="margin-top:18px"><span class="label">Die Schwimmstation: Ernte ohne Traktor</span><p style="margin:6px 0 0">Statt mit schweren Maschinen über weichen Boden zu fahren, kommen die Beete zur Arbeit. Wie das genau funktioniert, erzähle ich gern im persönlichen Gespräch.</p></div>
+    <div class="box" style="margin-top:18px"><span class="label">Die Schwimmstation: Ernte ohne Traktor</span><p style="margin:6px 0 0">Statt mit schweren Maschinen über weichen Boden zu fahren, kommen die Beete zur Arbeit. Wie das genau funktioniert, erzählen wir gern im persönlichen Gespräch.</p></div>
   </div>
 </section>
 
 <!-- ======================= 12 SÄULEN ======================= -->
 <section class="block" style="padding-top:20px">
   <div class="wrap">
-    <h2><small>Anbau · Back to the Roots</small>Alles, was der Acker kann – und mehr.</h2>
-    <p class="intro">AR-AWS heißt nicht: nur noch Schilf und Kräuter. Auf den <strong>trockenen Ländchen, Bermen und angrenzenden Mineralböden</strong> wächst weiterhin alles, was heute auf dem Acker steht – <strong>Brotgetreide wie Roggen und Dinkel</strong>, Hafer, Gerste, Kartoffeln, Rüben, Erbsen, Gemüse. Neu dazu kommen die <strong>Schwimmbeete</strong> – schwimmende Äcker für genau diese Nutzpflanzen – sowie Fischteich und Paludikultur. Und es ist die Chance für ein Umdenken – zurück zu robusten, regionalen Sorten, die hier jahrhundertelang zu Hause waren:</p>
+    <h2><small>Anbau · Back to the Roots</small>Alles, was der Acker kann, und mehr.</h2>
+    <p class="intro">AR-AWS heißt nicht: nur noch Schilf und Kräuter. Auf den <strong>trockenen Ländchen, Bermen und angrenzenden Mineralböden</strong> wächst weiterhin alles, was heute auf dem Acker steht, <strong>Brotgetreide wie Roggen und Dinkel</strong>, Hafer, Gerste, Kartoffeln, Rüben, Erbsen, Gemüse. Neu dazu kommen die <strong>Schwimmbeete</strong>, schwimmende Äcker für genau diese Nutzpflanzen, sowie Fischteich und Paludikultur. Und es ist die Chance für ein Umdenken, zurück zu robusten, regionalen Sorten, die hier jahrhundertelang zu Hause waren:</p>
 
     <img class="photo-band" src="img/ernte.jpg" alt="Pastinaken, Emmer, Ackerbohnen, Brunnenkresse und Fisch auf einem Holztisch" loading="lazy">
     <div class="swaps">
@@ -487,13 +509,13 @@
       <div><span class="from">Hochleistungsweizen</span><span class="arr">→</span><span class="to">Emmer &amp; Einkorn</span><small>Urgetreide, genügsam, gefragt in Bio-Bäckereien</small></div>
       <div><span class="from">Importierte Soja</span><span class="arr">→</span><span class="to">Ackerbohne, Erbse, Wasserlinse</span><small>Eiweiß aus der Region, Stickstoff aus der Luft</small></div>
       <div><span class="from">Brot aus Importweizen</span><span class="arr">→</span><span class="to">Luch-Roggen &amp; Dinkel</span><small>vom schwimmenden Acker, gebacken in der Region</small></div>
-      <div><span class="from">Zuchtlachs</span><span class="arr">→</span><span class="to">Schleie &amp; Karausche</span><small>heimische Fische aus Havel und Elbe – die Karausche steht sogar auf der Roten Liste</small></div>
+      <div><span class="from">Zuchtlachs</span><span class="arr">→</span><span class="to">Schleie &amp; Karausche</span><small>heimische Fische aus Havel und Elbe, die Karausche steht sogar auf der Roten Liste</small></div>
       <div><span class="from">Mineralwolle</span><span class="arr">→</span><span class="to">Rohrkolben &amp; Schilf</span><small>Bau- und Dämmstoff direkt aus der nassen Fläche</small></div>
     </div>
 
     <img class="photo-band" src="img/schwimmbeete_nah.jpg" alt="Schwimmbeete mit Brunnenkresse und Blattgemüse, darunter Fische im klaren Wasser" loading="lazy">
     <h3 class="sub3">Die 12 Säulen: Ackerbau auf dem Wasser</h3>
-    <p class="intro" style="margin-top:8px">Die Schwimmbeete sind schwimmende Äcker – <strong>frei bepflanzbar, je nach Saison und Nachfrage</strong>, mit einer klugen Mischung: <strong>Getreide und klassische Ackerkulturen</strong> für Brot und Versorgung, dazu auf einem Teil der Beete <strong>wertvolles Frischgemüse</strong> wie Brunnenkresse, Salat und Kräuter, das für den Berliner Markt das meiste Geld bringt. So gleicht sich beides aus: Nutzen <em>und</em> Gewinn.</p>
+    <p class="intro" style="margin-top:8px">Die Schwimmbeete sind schwimmende Äcker, <strong>frei bepflanzbar, je nach Saison und Nachfrage</strong>, mit einer klugen Mischung: <strong>Getreide und klassische Ackerkulturen</strong> für Brot und Versorgung, dazu auf einem Teil der Beete <strong>wertvolles Frischgemüse</strong> wie Brunnenkresse, Salat und Kräuter, das für den Berliner Markt das meiste Geld bringt. So gleicht sich beides aus: Nutzen <em>und</em> Gewinn.</p>
     <div class="pillars">
       <div><i>Brot</i><b>Roggen</b><span>das Brotgetreide der Mark</span></div>
       <div><i>Brot</i><b>Weizen</b><span>Back- und Mehlweizen</span></div>
@@ -508,34 +530,34 @@
       <div><i>Wurzel</i><b>Rüben, Möhren &amp; Lein</b><span>Hofsortiment, Leinöl</span></div>
       <div><i>Frisch</i><b>Brunnenkresse, Salat &amp; Kräuter</b><span>das Geld-Beet für Berlin</span></div>
     </div>
-    <p class="note" style="margin-top:12px">Ackerkulturen auf Schwimmbeeten sind Neuland – erprobt sind schwimmende Gärten bisher vor allem mit Gemüse. Welche Sorten auf den Beeten welche Erträge bringen, ist eine Kernfrage des Pilotprojekts. Die trockenen Ländchen bleiben zusätzlich für herkömmlichen Ackerbau nutzbar.</p>
+    <p class="note" style="margin-top:12px">Ackerkulturen auf Schwimmbeeten sind Neuland, erprobt sind schwimmende Gärten bisher vor allem mit Gemüse. Welche Sorten auf den Beeten welche Erträge bringen, ist eine Kernfrage des Pilotprojekts. Die trockenen Ländchen bleiben zusätzlich für herkömmlichen Ackerbau nutzbar.</p>
     <div class="box" style="margin-top:18px;border-color:var(--reed)">
       <span class="label" style="color:var(--reed2)">„Und woher kommt dann unser Brot?“</span>
       <ul style="margin:10px 0 0 20px">
-        <li><strong>Moorböden sind nur ein kleiner Teil der Agrarfläche</strong> – in Deutschland rund 7 %. Die großen Getreideflächen auf Mineralböden bleiben, wie sie sind.</li>
-        <li><strong>Auf den meisten Moorböden wächst heute gar kein Brotgetreide</strong>, sondern Gras und Futter – im Luch vor allem Grünland.</li>
+        <li><strong>Moorböden sind nur ein kleiner Teil der Agrarfläche</strong>, in Deutschland rund 7 %. Die großen Getreideflächen auf Mineralböden bleiben, wie sie sind.</li>
+        <li><strong>Auf den meisten Moorböden wächst heute gar kein Brotgetreide</strong>, sondern Gras und Futter, im Luch vor allem Grünland.</li>
         <li><strong>Der entwässerte Torf schwindet jedes Jahr.</strong> Die Böden sacken, Erträge brechen in Dürrejahren ein. Ohne Wasser verschwindet der Acker auf Dauer ohnehin.</li>
-        <li><strong>Getreide bleibt Teil des Systems:</strong> auf den trockenen Ländchen und auf den Schwimmbeeten. Dazu kommen Fisch, Fleisch, Gemüse und Eiweißpflanzen – mehr Lebensmittel aus derselben Fläche, nicht weniger.</li>
+        <li><strong>Getreide bleibt Teil des Systems:</strong> auf den trockenen Ländchen und auf den Schwimmbeeten. Dazu kommen Fisch, Gemüse und Eiweißpflanzen, mehr Lebensmittel aus derselben Fläche, nicht weniger.</li>
       </ul>
     </div>
-    <div class="box" style="margin-top:18px"><span class="label">Rund um die Beete</span><p style="margin:6px 0 0">Im Wasser leben heimische Fische, die über die Gräben von selbst einwandern – Schleie, Karausche, Rotfeder, Hecht – auf dem nassen Grünland weiden Wasserbüffel, am Ufer stehen Rohrkolben und Schilf als Baustoff.</p></div>
+    <div class="box" style="margin-top:18px"><span class="label">Rund um die Beete</span><p style="margin:6px 0 0">Im Wasser leben heimische Fische, die über die Gräben von selbst einwandern, Schleie, Karausche, Rotfeder, Hecht, auf dem nassen Grünland weiden Wasserbüffel, am Ufer stehen Rohrkolben und Schilf als Baustoff.</p></div>
     <div class="box" style="margin-top:18px"><span class="label">Pflanzenschutz ohne Chemie</span>
       <p style="margin:6px 0 8px">Weil die Beete frei bepflanzbar sind, lässt sich auf Schädlinge reagieren: Blüten wie Ringelblume oder Phacelia locken Nützlinge an, die Blattläuse und Raupen fressen; Duftpflanzen halten Schädlinge fern; die wechselnde Mischkultur verhindert, dass sich eine Plage überhaupt ausbreitet.</p>
-      <p style="margin:0">Chemischer Pflanzenschutz dreht sich dagegen im Kreis: Unkräuter und Schädlinge werden resistent – weltweit sind zahlreiche Arten dokumentiert, die gegen gängige Mittel unempfindlich geworden sind. Also wird mehr oder stärker gespritzt, und Rückstände landen in Gewässern und im Grundwasser. Dieselbe Spirale wie beim Entwässern – und derselbe Ausweg: mit der Natur arbeiten, nicht gegen sie.</p>
+      <p style="margin:0">Chemischer Pflanzenschutz dreht sich dagegen im Kreis: Unkräuter und Schädlinge werden resistent, weltweit sind zahlreiche Arten dokumentiert, die gegen gängige Mittel unempfindlich geworden sind. Also wird mehr oder stärker gespritzt, und Rückstände landen in Gewässern und im Grundwasser. Dieselbe Spirale wie beim Entwässern, und derselbe Ausweg: mit der Natur arbeiten, nicht gegen sie.</p>
     </div>
-    <div class="box" style="margin-top:18px"><span class="label">Die Natur zeigt den Weg</span><p style="margin:6px 0 0">Erlenbrüche, Weiden und Hecken gehören zum nassen Luch – nasse Erlenbrüche zählen zu den größten CO₂-Speichern, die wir haben. Wir müssen sie nicht pflanzen: Kommt das Wasser zurück, kehren sie an den Rändern von selbst zurück, genau dort, wo sie hingehören. Und der Biber, der in den letzten Jahren ins Havelland zurückgekehrt ist, zeigt uns schon heute mit seinen Dämmen, wohin das Wasser von Natur aus will. Wo Wiesenvögel offene Flächen brauchen, halten Wasserbüffel und Rinder die Landschaft offen.</p></div>
+    <div class="box" style="margin-top:18px"><span class="label">Die Natur zeigt den Weg</span><p style="margin:6px 0 0">Erlenbrüche, Weiden und Hecken gehören zum nassen Luch, nasse Erlenbrüche zählen zu den größten CO₂-Speichern, die wir haben. Wir müssen sie nicht pflanzen: Kommt das Wasser zurück, kehren sie an den Rändern von selbst zurück, genau dort, wo sie hingehören. Und der Biber, der in den letzten Jahren ins Havelland zurückgekehrt ist, zeigt uns schon heute mit seinen Dämmen, wohin das Wasser von Natur aus will. Wo Wiesenvögel offene Flächen brauchen, halten Wasserbüffel und Rinder die Landschaft offen.</p></div>
   </div>
 </section>
 
 <!-- ======================= WIESENVÖGEL ======================= -->
 <section class="block" style="padding-top:20px" id="natur">
   <div class="wrap">
-    <h2><small>Naturschutz von Anfang an</small>Gut für Wiesenvögel – auch für die Großtrappe</h2>
+    <h2><small>Naturschutz von Anfang an</small>Gut für Wiesenvögel, auch für die Großtrappe</h2>
     <p class="intro">Das Havelländische Luch ist eines der letzten Gebiete Deutschlands, in denen die Großtrappe brütet. Sie braucht weite, offene Flächen. Deshalb gilt für AR-AWS:</p>
     <div class="rules" style="margin-top:14px">
-      <div><b>Gemeinsam wählen</b><span>Der Standort des Pilotkerns wird von Beginn an mit dem Schutzgebietsmanagement und dem Vogelschutz abgestimmt – sensible Bereiche bleiben außen vor.</span></div>
+      <div><b>Gemeinsam wählen</b><span>Der Standort des Pilotkerns wird von Beginn an mit dem Schutzgebietsmanagement und dem Vogelschutz abgestimmt, sensible Bereiche bleiben außen vor.</span></div>
       <div><b>Offen halten</b><span>Wo Wiesenvögel weite, offene Flächen brauchen, halten Wasserbüffel und Rinder die Landschaft offen.</span></div>
-      <div><b>Futter für Küken</b><span>Nasse, blütenreiche Säume bringen viele Insekten – genau die Nahrung, die Küken von Wiesenvögeln in den ersten Wochen brauchen.</span></div>
+      <div><b>Futter für Küken</b><span>Nasse, blütenreiche Säume bringen viele Insekten, genau die Nahrung, die Küken von Wiesenvögeln in den ersten Wochen brauchen.</span></div>
     </div>
     <p class="intro" style="margin-top:14px">Das Ziel: ein Pilot, der dem Artenschutz nützt <em>und</em> sich für den Landwirt trägt. Denn nur was sich trägt, machen andere nach.</p>
   </div>
@@ -549,7 +571,7 @@
     <div class="who" style="grid-template-columns:repeat(3,1fr)">
       <div><div class="ico">🌫️</div><b>Emissionen</b><p>CO₂ und Methan je Bewirtschaftungskammer.</p></div>
       <div><div class="ico">🧪</div><b>Nährstoffe</b><p>Phosphor aus dem Torf, Einträge aus dem Vorfluter.</p></div>
-      <div><div class="ico">🦅</div><b>Biodiversität</b><p>Artenvielfalt – abgestimmt mit dem Vogelschutz.</p></div>
+      <div><div class="ico">🦅</div><b>Biodiversität</b><p>Artenvielfalt, abgestimmt mit dem Vogelschutz.</p></div>
     </div>
   </div>
 </section>
@@ -558,29 +580,29 @@
 <section class="block" style="padding-top:20px">
   <div class="wrap">
     <h2><small>Haltung</small>Frei nutzbar. Für alle.</h2>
-    <p class="intro">Das Konzept steht unter <strong>CC BY 4.0</strong>: Landwirte, Gemeinden, Wasser- und Bodenverbände, Forschung und Naturschutz dürfen es frei verwenden, verändern und umsetzen. Die Technik, mit der unsere Firma es umsetzt, ist davon getrennt und zum Patent angemeldet. Wer eine Fläche, eine Idee, Kritik oder Interesse an einem Pilotprojekt hat: Ich freue mich über jede Nachricht, gern auch zu einem Treffen vor Ort im Luch.</p>
+    <p class="intro">Das Konzept steht unter <strong>CC BY 4.0</strong>: Landwirte, Gemeinden, Wasser- und Bodenverbände, Forschung und Naturschutz dürfen es frei verwenden, verändern und umsetzen. Die Technik, mit der unsere Firma es umsetzt, ist davon getrennt und zum Patent angemeldet. Wer eine Fläche, eine Idee, Kritik oder Interesse an einem Pilotprojekt hat: Wir freuen uns über jede Nachricht, gern auch zu einem Treffen vor Ort im Luch.</p>
     <div class="box" style="border-color:var(--moss)">
       <span class="label">Partner für den Pilotkern gesucht</span>
-      <p style="margin:6px 0 10px">Für die ersten 10 Hektar suche ich Mitstreiter – Menschen und Organisationen, die nicht nur zuhören, sondern mit anpacken wollen:</p>
+      <p style="margin:6px 0 10px">Für die ersten 10 Hektar suchen wir Mitstreiter, Menschen und Organisationen, die nicht nur zuhören, sondern mit anpacken wollen:</p>
       <ul style="margin-bottom:6px">
         <li><b>Flächeneigentümer &amp; Landwirte</b> im Havelland, die eine Fläche für den Pilot einbringen oder pachten lassen</li>
-        <li><b>Investoren, Stiftungen &amp; Unternehmen</b>, die den Eigenanteil mitfinanzieren – eine Beteiligung läuft dabei nur über die Firma oder das Pilotprojekt, nie über den gemeinnützigen Verein</li>
+        <li><b>Investoren, Stiftungen &amp; Unternehmen</b>, die den Eigenanteil mitfinanzieren, eine Beteiligung läuft dabei nur über die Firma oder das Pilotprojekt, nie über den gemeinnützigen Verein</li>
         <li><b>Wasserbau, Planung &amp; Forschung</b>, die Genehmigung, Bau und Monitoring professionell begleiten</li>
         <li><b>Gastronomie, Hofläden &amp; Abo-Kisten</b> in Berlin, die Fisch, Brunnenkresse und Luch-Brot abnehmen</li>
       </ul>
-      <p style="margin:0">Ich bringe das Konzept, die Ortskenntnis und die Energie mit. Sprechen wir – gern vor Ort im Luch. <a href="investoren.html"><strong>→ Steckbrief für Partner &amp; Investoren</strong></a></p>
+      <p style="margin:0">Wir bringen das Konzept, die Ortskenntnis und die Energie mit. Sprechen wir, gern vor Ort im Luch. <a href="investoren.html"><strong>→ Steckbrief für Partner &amp; Investoren</strong></a></p>
     </div>
         <div class="box" style="border-color:var(--reed)">
-      <span class="label" style="color:var(--reed2)">Stand des Dossiers – Version 1.1 in Arbeit</span>
+      <span class="label" style="color:var(--reed2)">Stand des Dossiers: Version 1.1 in Arbeit</span>
       <p style="margin:6px 0 8px">Das Dossier (Version 1.0) wird gerade überarbeitet. Diese Seite zeigt bereits den aktuellen Stand. Die wichtigsten Änderungen:</p>
       <ul style="margin:0 0 0 20px">
         <li>Gehölze (Erlen, Weiden, Hecken) werden nicht gepflanzt, sondern kehren an den Rändern von selbst zurück; Beweidung hält Wiesenvogel-Flächen offen.</li>
         <li>Ackerkulturen auch auf den Schwimmbeeten, ergänzt durch Frischgemüse; nur heimische Fische aus Havel und Elbe.</li>
-        <li>Nährstoffe realistischer: Ein extensiver Teich düngt wenig – wichtigere Quellen sind Phosphor aus dem Torf und Einträge aus dem Vorfluter.</li>
+        <li>Nährstoffe realistischer: Ein extensiver Teich düngt wenig, wichtigere Quellen sind Phosphor aus dem Torf und Einträge aus dem Vorfluter.</li>
         <li>Neu: Methan- und Nährstoffbilanz je Bewirtschaftungskammer als Kernaufgabe des wissenschaftlichen Monitorings.</li>
-        <li>Neu: Wir arbeiten mit der Natur – Wasserflächen entstehen dort, wo das Wasser von selbst zurückkehrt; heimische Fische besiedeln sie über die Gräben.</li>
+        <li>Neu: Wir arbeiten mit der Natur, Wasserflächen entstehen dort, wo das Wasser von selbst zurückkehrt; heimische Fische besiedeln sie über die Gräben.</li>
         <li>Neu: Dränverschluss mit ungebrannten Lehmstopfen; Förderwege über das Land Brandenburg und das ANK.</li>
-        <li>Neu: Der Autor will den Pilot gemeinsam mit Landwirten und Partnern selbst umsetzen; das Konzept bleibt frei nutzbar (CC BY 4.0).</li>
+        <li>Neu: Die Initiative will den Pilot gemeinsam mit Landwirten und Partnern selbst umsetzen; das Konzept bleibt frei nutzbar (CC BY 4.0).</li>
       </ul>
     </div>
     <p>
@@ -590,14 +612,16 @@
 
     <div class="box">
       <span class="label">Abstract (English)</span>
-      <p>Large parts of the Havelland region (Brandenburg, Germany) consist of fen peat drained since the 1960s–80s. This open concept paper proposes AR-AWS: restoring the drainage-altered water system from a 10-ha pilot core, fully decommissioning legacy drainage. About 70 % of the module is paludiculture, about 20 % a pond with extensive native fish polyculture and rotating floating beds (open water ≥ 60–70 %), about 10 % dikes and dry islands, with trees returning at the edges by natural succession. Rewetting is voluntary and publicly funded in Brandenburg; in protected bird areas only open wet grassland according to nature-conservation rules applies. A scientifically monitored pilot is recommended. Free to use under CC BY 4.0.</p>
+      <p>Large parts of the Havelland region (Brandenburg, Germany) consist of fen peat drained since the 1960s-80s. This open concept paper proposes AR-AWS: restoring the drainage-altered water system from a 10-ha pilot core, fully decommissioning legacy drainage. About 70 % of the module is paludiculture, about 20 % a pond with extensive native fish polyculture and rotating floating beds (open water ≥ 60-70 %), about 10 % dikes and dry islands, with trees returning at the edges by natural succession. Rewetting is voluntary and publicly funded in Brandenburg; in protected bird areas only open wet grassland according to nature-conservation rules applies. A scientifically monitored pilot is recommended. Free to use under CC BY 4.0.</p>
     </div>
     <div class="box">
       <span class="label">Zitierhinweis</span>
-      <p>Seyffarth, D. (2026): Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS). Renaturierung der historischen Luch-Wasserlandschaft – Konzept-Dossier, Version 1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.23521417">https://doi.org/10.5281/zenodo.23521417</a></p>
+      <p>Seyffarth, D. (2026): Das Aquaponisch-Retentionsbasierte Agrarsystem (AR-AWS). Renaturierung der historischen Luch-Wasserlandschaft, Konzept-Dossier, Version 1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.23521417">https://doi.org/10.5281/zenodo.23521417</a></p>
     </div>
   </div>
 </section>
+
+</div>
 
 <footer>
   AR-AWS · Daniel Seyffarth, Berlin · CC BY 4.0 · Konzeptpapier, nicht peer-reviewed · Förderangaben nach Richtlinien Brandenburg, ohne Gewähr · Gemeinnütziger Verein in Gründung
